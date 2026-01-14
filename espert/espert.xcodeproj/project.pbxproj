@@ -1,0 +1,628 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		573BE4952C62C8710009658B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 573BE4942C62C8710009658B /* AppDelegate.swift */; };
+		57DE91DF2C611F8F00B179BF /* espertApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57DE91DE2C611F8F00B179BF /* espertApp.swift */; };
+		57DE91E12C611F8F00B179BF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57DE91E02C611F8F00B179BF /* ContentView.swift */; };
+		57DE91E32C611F9200B179BF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 57DE91E22C611F9200B179BF /* Assets.xcassets */; };
+		57DE91E62C611F9200B179BF /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 57DE91E52C611F9200B179BF /* Preview Assets.xcassets */; };
+		57DE91F02C611F9200B179BF /* espertTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57DE91EF2C611F9200B179BF /* espertTests.swift */; };
+		57DE91FA2C611F9200B179BF /* espertUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57DE91F92C611F9200B179BF /* espertUITests.swift */; };
+		57DE91FC2C611F9200B179BF /* espertUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57DE91FB2C611F9200B179BF /* espertUITestsLaunchTests.swift */; };
+		57DE920A2C61203000B179BF /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 57DE92092C61203000B179BF /* CoreBluetooth.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		57DE91EC2C611F9200B179BF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 57DE91D32C611F8F00B179BF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 57DE91DA2C611F8F00B179BF;
+			remoteInfo = espert;
+		};
+		57DE91F62C611F9200B179BF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 57DE91D32C611F8F00B179BF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 57DE91DA2C611F8F00B179BF;
+			remoteInfo = espert;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		573BE48F2C62B24A0009658B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		573BE4942C62C8710009658B /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		57DE91DB2C611F8F00B179BF /* espert.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = espert.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		57DE91DE2C611F8F00B179BF /* espertApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = espertApp.swift; sourceTree = "<group>"; };
+		57DE91E02C611F8F00B179BF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		57DE91E22C611F9200B179BF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		57DE91E52C611F9200B179BF /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		57DE91EB2C611F9200B179BF /* espertTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = espertTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		57DE91EF2C611F9200B179BF /* espertTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = espertTests.swift; sourceTree = "<group>"; };
+		57DE91F52C611F9200B179BF /* espertUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = espertUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		57DE91F92C611F9200B179BF /* espertUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = espertUITests.swift; sourceTree = "<group>"; };
+		57DE91FB2C611F9200B179BF /* espertUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = espertUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		57DE92092C61203000B179BF /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = System/Library/Frameworks/CoreBluetooth.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		57DE91D82C611F8F00B179BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57DE920A2C61203000B179BF /* CoreBluetooth.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57DE91E82C611F9200B179BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57DE91F22C611F9200B179BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		57DE91D22C611F8F00B179BF = {
+			isa = PBXGroup;
+			children = (
+				573BE4942C62C8710009658B /* AppDelegate.swift */,
+				57DE91DD2C611F8F00B179BF /* espert */,
+				57DE91EE2C611F9200B179BF /* espertTests */,
+				57DE91F82C611F9200B179BF /* espertUITests */,
+				57DE91DC2C611F8F00B179BF /* Products */,
+				57DE92082C61202F00B179BF /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		57DE91DC2C611F8F00B179BF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				57DE91DB2C611F8F00B179BF /* espert.app */,
+				57DE91EB2C611F9200B179BF /* espertTests.xctest */,
+				57DE91F52C611F9200B179BF /* espertUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		57DE91DD2C611F8F00B179BF /* espert */ = {
+			isa = PBXGroup;
+			children = (
+				573BE48F2C62B24A0009658B /* Info.plist */,
+				57DE91DE2C611F8F00B179BF /* espertApp.swift */,
+				57DE91E02C611F8F00B179BF /* ContentView.swift */,
+				57DE91E22C611F9200B179BF /* Assets.xcassets */,
+				57DE91E42C611F9200B179BF /* Preview Content */,
+			);
+			path = espert;
+			sourceTree = "<group>";
+		};
+		57DE91E42C611F9200B179BF /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				57DE91E52C611F9200B179BF /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		57DE91EE2C611F9200B179BF /* espertTests */ = {
+			isa = PBXGroup;
+			children = (
+				57DE91EF2C611F9200B179BF /* espertTests.swift */,
+			);
+			path = espertTests;
+			sourceTree = "<group>";
+		};
+		57DE91F82C611F9200B179BF /* espertUITests */ = {
+			isa = PBXGroup;
+			children = (
+				57DE91F92C611F9200B179BF /* espertUITests.swift */,
+				57DE91FB2C611F9200B179BF /* espertUITestsLaunchTests.swift */,
+			);
+			path = espertUITests;
+			sourceTree = "<group>";
+		};
+		57DE92082C61202F00B179BF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				57DE92092C61203000B179BF /* CoreBluetooth.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		57DE91DA2C611F8F00B179BF /* espert */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57DE91FF2C611F9200B179BF /* Build configuration list for PBXNativeTarget "espert" */;
+			buildPhases = (
+				57DE91D72C611F8F00B179BF /* Sources */,
+				57DE91D82C611F8F00B179BF /* Frameworks */,
+				57DE91D92C611F8F00B179BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = espert;
+			productName = espert;
+			productReference = 57DE91DB2C611F8F00B179BF /* espert.app */;
+			productType = "com.apple.product-type.application";
+		};
+		57DE91EA2C611F9200B179BF /* espertTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57DE92022C611F9200B179BF /* Build configuration list for PBXNativeTarget "espertTests" */;
+			buildPhases = (
+				57DE91E72C611F9200B179BF /* Sources */,
+				57DE91E82C611F9200B179BF /* Frameworks */,
+				57DE91E92C611F9200B179BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				57DE91ED2C611F9200B179BF /* PBXTargetDependency */,
+			);
+			name = espertTests;
+			productName = espertTests;
+			productReference = 57DE91EB2C611F9200B179BF /* espertTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		57DE91F42C611F9200B179BF /* espertUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57DE92052C611F9200B179BF /* Build configuration list for PBXNativeTarget "espertUITests" */;
+			buildPhases = (
+				57DE91F12C611F9200B179BF /* Sources */,
+				57DE91F22C611F9200B179BF /* Frameworks */,
+				57DE91F32C611F9200B179BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				57DE91F72C611F9200B179BF /* PBXTargetDependency */,
+			);
+			name = espertUITests;
+			productName = espertUITests;
+			productReference = 57DE91F52C611F9200B179BF /* espertUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		57DE91D32C611F8F00B179BF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				KnownAssetTags = (
+					New,
+				);
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					57DE91DA2C611F8F00B179BF = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					57DE91EA2C611F9200B179BF = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 57DE91DA2C611F8F00B179BF;
+					};
+					57DE91F42C611F9200B179BF = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 57DE91DA2C611F8F00B179BF;
+					};
+				};
+			};
+			buildConfigurationList = 57DE91D62C611F8F00B179BF /* Build configuration list for PBXProject "espert" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 57DE91D22C611F8F00B179BF;
+			productRefGroup = 57DE91DC2C611F8F00B179BF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				57DE91DA2C611F8F00B179BF /* espert */,
+				57DE91EA2C611F9200B179BF /* espertTests */,
+				57DE91F42C611F9200B179BF /* espertUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		57DE91D92C611F8F00B179BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57DE91E62C611F9200B179BF /* Preview Assets.xcassets in Resources */,
+				57DE91E32C611F9200B179BF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57DE91E92C611F9200B179BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57DE91F32C611F9200B179BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		57DE91D72C611F8F00B179BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				573BE4952C62C8710009658B /* AppDelegate.swift in Sources */,
+				57DE91E12C611F8F00B179BF /* ContentView.swift in Sources */,
+				57DE91DF2C611F8F00B179BF /* espertApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57DE91E72C611F9200B179BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57DE91F02C611F9200B179BF /* espertTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57DE91F12C611F9200B179BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57DE91FA2C611F9200B179BF /* espertUITests.swift in Sources */,
+				57DE91FC2C611F9200B179BF /* espertUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		57DE91ED2C611F9200B179BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 57DE91DA2C611F8F00B179BF /* espert */;
+			targetProxy = 57DE91EC2C611F9200B179BF /* PBXContainerItemProxy */;
+		};
+		57DE91F72C611F9200B179BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 57DE91DA2C611F8F00B179BF /* espert */;
+			targetProxy = 57DE91F62C611F9200B179BF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		57DE91FD2C611F9200B179BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		57DE91FE2C611F9200B179BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		57DE92002C611F9200B179BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"espert/Preview Content\"";
+				DEVELOPMENT_TEAM = 6N9C3T5M5A;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = espert/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "This app uses Bluetooth to connect to devices";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "This app uses Bluetooth to connect to devices";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = mnkybsns.espert;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		57DE92012C611F9200B179BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"espert/Preview Content\"";
+				DEVELOPMENT_TEAM = 6N9C3T5M5A;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = espert/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "This app uses Bluetooth to connect to devices";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "This app uses Bluetooth to connect to devices";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = mnkybsns.espert;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		57DE92032C611F9200B179BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6N9C3T5M5A;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "$(This app uses Bluetooth to connect to ESP32 beacon and monitor RSSI values.)";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "$(This app uses Bluetooth to connect to ESP32 beacon and monitor RSSI values.)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = mnkybsns.espertTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/espert.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/espert";
+			};
+			name = Debug;
+		};
+		57DE92042C611F9200B179BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6N9C3T5M5A;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "$(This app uses Bluetooth to connect to ESP32 beacon and monitor RSSI values.)";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "$(This app uses Bluetooth to connect to ESP32 beacon and monitor RSSI values.)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = mnkybsns.espertTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/espert.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/espert";
+			};
+			name = Release;
+		};
+		57DE92062C611F9200B179BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6N9C3T5M5A;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = mnkybsns.espertUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = espert;
+			};
+			name = Debug;
+		};
+		57DE92072C611F9200B179BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6N9C3T5M5A;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = mnkybsns.espertUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = espert;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		57DE91D62C611F8F00B179BF /* Build configuration list for PBXProject "espert" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57DE91FD2C611F9200B179BF /* Debug */,
+				57DE91FE2C611F9200B179BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57DE91FF2C611F9200B179BF /* Build configuration list for PBXNativeTarget "espert" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57DE92002C611F9200B179BF /* Debug */,
+				57DE92012C611F9200B179BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57DE92022C611F9200B179BF /* Build configuration list for PBXNativeTarget "espertTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57DE92032C611F9200B179BF /* Debug */,
+				57DE92042C611F9200B179BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57DE92052C611F9200B179BF /* Build configuration list for PBXNativeTarget "espertUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57DE92062C611F9200B179BF /* Debug */,
+				57DE92072C611F9200B179BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 57DE91D32C611F8F00B179BF /* Project object */;
+}
